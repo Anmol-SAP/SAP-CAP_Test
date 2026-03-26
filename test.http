@@ -1,0 +1,42 @@
+###
+#
+# Browse Books
+#
+
+GET  http://localhost:4004/odata/v4/catalog/Books
+
+
+###
+#Browse books by id
+GET  http://localhost:4004/odata/v4/catalog/Books(550e8400-e29b-41d4-a716-446655440000)
+
+###
+#Inser a new record
+
+POST  http://localhost:4004/odata/v4/catalog/Books
+Content-Type: application/json
+
+{
+    "title" : "My Change",
+    "author" : "Jinoy",
+    "price" : 1000.12,
+    "stock" : 11
+}
+
+###
+#Update a new record
+
+PUT   http://localhost:4004/odata/v4/catalog/Books(550e8400-e29b-41d4-a716-446655440000)
+Content-Type: application/json
+
+{
+    "title" : "Test Change",
+    "author" : "Jinoy",
+    "price" : 1000.12,
+    "stock" : 11
+}
+
+###
+#Delete a new record
+
+DELETE  http://localhost:4004/odata/v4/catalog/Books(550e8400-e29b-41d4-a716-446655440000)

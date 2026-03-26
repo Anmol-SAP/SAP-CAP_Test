@@ -1,0 +1,286 @@
+<mvc:View controllerName="customviewbookshop.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:tnt="sap.tnt"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    	<tnt:ToolHeader id="shellLikeToolHeader" class="sapUiTinyMargin">
+			<Button id="_IDGenButton2" icon="sap-icon://menu2" type="Transparent" tooltip="Menu" press=".onCollapseExpandPress">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData" priority="NeverOverflow"/>
+				</layoutData>
+			</Button>
+			<Image id="_IDGenImage" src="test-resources/sap/tnt/images/SAP_Logo.png" decorative="false" press="onLogoPressed" tooltip="SAP Logo" width="60px" height="30px">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData1" priority="NeverOverflow"/>
+				</layoutData>
+			</Image>
+			<Title text="Prоduct Name" wrapping="false" id="productName">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData2" priority="Disappear"/>
+				</layoutData>
+			</Title>
+			<Text text="Second title" wrapping="false" id="secondTitle">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData3" priority="Disappear"/>
+				</layoutData>
+			</Text>
+			<ToolbarSpacer id="_IDGenToolbarSpacer" />
+			<SearchField width="25rem" id="searchField">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData4" priority="Low" group="1"/>
+				</layoutData>
+			</SearchField>
+			<Button visible="false" icon="sap-icon://search" type="Transparent" id="searchButton" tooltip="Search"/>
+			<OverflowToolbarButton id="_IDGenOverflowToolbarButton" icon="sap-icon://da" type="Transparent" tooltip="Joule" text="Joule">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData5" group="2"/>
+				</layoutData>
+			</OverflowToolbarButton>
+			<OverflowToolbarButton id="_IDGenOverflowToolbarButton1" icon="sap-icon://source-code" type="Transparent" tooltip="Action 1" text="Action 1">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData6" group="2"/>
+				</layoutData>
+			</OverflowToolbarButton>
+			<OverflowToolbarButton id="_IDGenOverflowToolbarButton2" icon="sap-icon://card" type="Transparent" tooltip="Action 2" text="Action 2">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData7" group="2"/>
+				</layoutData>
+			</OverflowToolbarButton>
+			<OverflowToolbarButton id="_IDGenOverflowToolbarButton3" icon="sap-icon://action-settings" type="Transparent" text="Settings"/>
+			<Button id="_IDGenButton3" icon="sap-icon://bell" type="Transparent" tooltip="Notification">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData8" priority="NeverOverflow"/>
+				</layoutData>
+			</Button>
+			<tnt:ToolHeaderUtilitySeparator id="_IDGenToolHeaderUtilitySeparator"/>
+			<OverflowToolbarButton id="_IDGenOverflowToolbarButton4" icon="sap-icon://grid" type="Transparent" text="My Products" tooltip="My Products"/>
+			<Avatar id="_IDGenAvatar" src="test-resources/sap/tnt/images/Woman_avatar_01.png" displaySize="XS" press=".onAvatarPressed" tooltip="Profile">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData9" priority="NeverOverflow"/>
+				</layoutData>
+			</Avatar>
+		</tnt:ToolHeader>
+
+<HBox id="_IDGenHBox4">
+
+    <VBox id="_IDGenVBox7">
+    
+    <tnt:SideNavigation id="sideNavigation" selectedKey="walked" expanded="true">
+    
+			<tnt:NavigationList id="_IDGenNavigationList">
+				<tnt:NavigationListItem id="_IDGenNavigationListItem1" text="Home" icon="sap-icon://home" />
+				<tnt:NavigationListGroup id="_IDGenNavigationListGroup" text="New">
+					<tnt:NavigationListItem id="_IDGenNavigationListItem2" text="Add Books" icon="sap-icon://people-connected" press=".onAddBookPress" />
+					<tnt:NavigationListItem id="_IDGenNavigationListItem3" text="Building" icon="sap-icon://building" >
+						<tnt:NavigationListItem id="_IDGenNavigationListItem4" text="Office 01" />
+						<tnt:NavigationListItem id="_IDGenNavigationListItem5" text="Office 02" />
+					</tnt:NavigationListItem>
+					<tnt:NavigationListItem id="_IDGenNavigationListItem6" text="Mileage" icon="sap-icon://mileage" >
+						<tnt:NavigationListItem id="_IDGenNavigationListItem7" text="Driven" />
+						<tnt:NavigationListItem text="Walked" id="walked" />
+					</tnt:NavigationListItem>
+				</tnt:NavigationListGroup>
+				<tnt:NavigationListGroup id="_IDGenNavigationListGroup1" text="Recently used">
+					<tnt:NavigationListItem id="_IDGenNavigationListItem8" text="View Books" icon="sap-icon://kpi-managing-my-area" press=".onViewBookPress" />
+					<tnt:NavigationListItem id="_IDGenNavigationListItem9" text="Flight" icon="sap-icon://flight" />
+					<tnt:NavigationListItem id="_IDGenNavigationListItem10" text="Map" icon="sap-icon://map-2" />
+				</tnt:NavigationListGroup>
+				<tnt:NavigationListGroup id="_IDGenNavigationListGroup2" text="Restricted" enabled="false">
+					<tnt:NavigationListItem id="_IDGenNavigationListItem11" text="Running" icon="sap-icon://physical-activity" />
+					<tnt:NavigationListItem id="_IDGenNavigationListItem12" text="Scissors" icon="sap-icon://scissors" />
+				</tnt:NavigationListGroup>
+				<tnt:NavigationListItem id="_IDGenNavigationListItem13" text="Transport" icon="sap-icon://passenger-train" />
+			</tnt:NavigationList>
+			<tnt:fixedItem>
+				<tnt:NavigationList id="_IDGenNavigationList1">
+					<tnt:NavigationListItem id="_IDGenNavigationListItem14" text="Bar Chart" icon="sap-icon://bar-chart" />
+					<tnt:NavigationListItem id="_IDGenNavigationListItem15" selectable="false" href="https://sap.com" target="_blank" text="External Link" icon="sap-icon://attachment" />
+					<tnt:NavigationListItem id="_IDGenNavigationListItem16" selectable="false" href="https://sap.com" target="_top" text="External Link _top" icon="sap-icon://attachment" />
+					<tnt:NavigationListItem id="_IDGenNavigationListItem17" text="Compare" icon="sap-icon://compare" />
+				</tnt:NavigationList>
+			</tnt:fixedItem>
+		</tnt:SideNavigation>
+
+</VBox>
+  
+   
+   <VBox id="_IDGenVBox8">
+
+    	<Panel id="_IDGenPanel"  class="sapUiResponsiveMargin" accessibleRole="Region" width="60rem" visible="false">
+		<headerToolbar>
+			<OverflowToolbar id="_IDGenOverflowToolbar">
+				<Title id="_IDGenTitle1" text="Add new Item"/>
+			</OverflowToolbar>
+		</headerToolbar>
+
+
+   
+   <Breadcrumbs id="_IDGenBreadcrumbs">
+   <Link id="_IDGenLink" text="Master"></Link>
+   </Breadcrumbs>
+
+    <HBox id="_IDGenHBox" >
+    
+    <VBox id="_IDGenVBox">
+    <Label id="_IDGenLabel1" text="Title"></Label>
+    <Input id="_IDGenInput1" placeholder="Enter your title"> </Input>
+    
+    </VBox>
+     <VBox id="_IDGenVBox1">
+    <Label id="_IDGenLabel" text="Author"></Label>
+    <Input id="_IDGenInput2" placeholder="Enter your Author"> </Input>
+    
+    </VBox>
+
+     <VBox id="_IDGenVBox2" >
+    <Label id="_IDGenLabel2"  text="Price"></Label>
+    <Input id="_IDGenInput"  placeholder="Enter your Price"> </Input>
+    
+    </VBox>
+    
+    </HBox>
+
+       <HBox id="_IDGenHBox2"  >
+    
+    <VBox id="_IDGenVBox3" >
+    <Label id="_IDGenLabel3"  text="Stock"></Label>
+    <Input id="_IDGenInput3"  placeholder="Enter your stock"> </Input>
+    
+    </VBox>
+     <VBox id="_IDGenVBox4" >
+    <Label id="_IDGenLabel4"  text="Location"></Label>
+    <Input id="_IDGenInput4"  placeholder="Enter your location"> </Input>
+    
+    </VBox>
+
+     <VBox id="_IDGenVBox5" >
+    <Label id="_IDGenLabel5"  text="Genre"></Label>
+    <Input id="_IDGenInput5"  placeholder="Enter your Genre"> </Input>
+    
+    </VBox>
+    
+    </HBox>
+    <HBox id="_IDGenHBox3" >
+    <VBox id="_IDGenVBox6" >
+    <Button id="_IDGenButton" text="Submit" press="onSubmit"></Button>
+    </VBox>
+    
+    </HBox>
+    </Panel>
+    <Panel id="_IDGenPanel1" class="sapUiResponsiveMargin" headerText="Book Details" visible="false">
+    	<Table id="idProductsTable" items="{/Books}">
+		
+		
+		<columns>
+			<Column id="_IDGenColumn">
+				<Text id="_IDGenText1" text="Title" />
+			</Column>
+			<Column id="_IDGenColumn1">
+				<Text id="_IDGenText2" text="Author" />
+			</Column>
+			<Column id="_IDGenColumn2">
+				<Text id="_IDGenText3" text="Price" />
+			</Column>
+			<Column id="_IDGenColumn3">
+				<Text id="_IDGenText4" text="Stock" />
+			</Column>
+			<Column id="_IDGenColumn4">
+				<Text id="_IDGenText5" text="Genre" />
+			</Column>
+			<Column id="_IDGenColumn5">
+				<Text id="_IDGenText6Action" text="Action" />
+			</Column>
+		</columns>
+		<items>
+			<ColumnListItem id="_IDGenColumnListItem" >
+				<cells>
+					<Text id="_IDGenText8" text="{title}"></Text>
+					<Text id="_IDGenText6"
+						text="{author}" />
+					<Text id="_IDGenText7"
+						text="{price}" />
+					<Text id="_IDGenText9" text="{stock}"></Text>
+                    <Text id="_IDGenText10" text="{genre}"></Text>
+					<Button id="_IDGenText10Action" text="..." press="onActionPressed($event)"></Button>
+				</cells>
+			</ColumnListItem>
+		</items>
+	</Table>
+    
+    </Panel>
+
+	<Panel id="_IDGenPanel2"  class="sapUiResponsiveMargin" accessibleRole="Region" width="60rem" visible="false">
+		<headerToolbar>
+			<OverflowToolbar id="_IDGenOverflowToolbaredit">
+				<Title id="_IDGenTitle1edit" text="Add new Item"/>
+			</OverflowToolbar>
+		</headerToolbar>
+
+
+   
+   <Breadcrumbs id="_IDGenBreadcrumbsedit">
+   <Link id="_IDGenLinkedit" text="Master"></Link>
+   </Breadcrumbs>
+
+    <HBox id="_IDGenHBoxedit" >
+    
+    <VBox id="_IDGenVBoxedit">
+
+	<Label id="_IDGenLabel0edit" text="ID"></Label>
+    <Input id="_IDGenInput0edit" placeholder="ID" editable="false"> </Input>
+
+    <Label id="_IDGenLabel1edit" text="Title"></Label>
+    <Input id="_IDGenInput1edit" placeholder="Enter your title"> </Input>
+    
+    </VBox>
+     <VBox id="_IDGenVBox1edit">
+    <Label id="_IDGenLabeledit" text="Author"></Label>
+    <Input id="_IDGenInput2edit" placeholder="Enter your Author"> </Input>
+    
+    </VBox>
+
+     <VBox id="_IDGenVBox2edit" >
+    <Label id="_IDGenLabel2edit"  text="Price"></Label>
+    <Input id="_IDGenInputedit"  placeholder="Enter your Price"> </Input>
+    
+    </VBox>
+    
+    </HBox>
+
+       <HBox id="_IDGenHBox2edit"  >
+    
+    <VBox id="_IDGenVBox3edit" >
+    <Label id="_IDGenLabel3edit"  text="Stock"></Label>
+    <Input id="_IDGenInput3edit"  placeholder="Enter your stock"> </Input>
+    
+    </VBox>
+     <VBox id="_IDGenVBox4edit" >
+    <Label id="_IDGenLabel4edit"  text="Location"></Label>
+    <Input id="_IDGenInput4edit"  placeholder="Enter your location"> </Input>
+    
+    </VBox>
+
+     <VBox id="_IDGenVBox5edit" >
+    <Label id="_IDGenLabel5edit"  text="Genre"></Label>
+    <Input id="_IDGenInput5edit"  placeholder="Enter your Genre"> </Input>
+    
+    </VBox>
+    
+    </HBox>
+    <HBox id="_IDGenHBox3edit" >
+    <VBox id="_IDGenVBox6edit" >
+    <Button id="_IDGenButtonedit" text="Update" press="onUpdate"></Button>
+    </VBox>
+    
+    </HBox>
+    </Panel>
+
+
+
+
+
+    </VBox>
+    
+    </HBox>
+    </Page>
+</mvc:View>
